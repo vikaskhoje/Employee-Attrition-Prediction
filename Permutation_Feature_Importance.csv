@@ -1,0 +1,16 @@
+Feature,Importance_Mean,Importance_Std
+OverTime,0.1077,0.013
+NumCompaniesWorked,0.0275,0.0095
+YearsSinceLastPromotion,0.0242,0.0059
+BusinessTravel,0.0198,0.0089
+MaritalStatus,0.0177,0.0084
+JobSatisfaction,0.0151,0.0046
+TrainingTimesLastYear,0.0133,0.0024
+JobInvolvement,0.011,0.0084
+StockOptionLevel,0.0109,0.0054
+EnvironmentSatisfaction,0.0102,0.0104
+Gender,0.0095,0.004
+MonthlyIncome,0.0087,0.0085
+YearsInCurrentRole,0.0081,0.0083
+YearsWithCurrManager,0.0073,0.0101
+YearsAtCompany,0.0059,0.0048

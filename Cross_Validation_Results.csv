@@ -1,0 +1,5 @@
+Model,Accuracy_CV,Precision_CV,Recall_CV,F1_CV,ROC_AUC_CV
+Logistic Regression,0.7534,0.3721,0.7368,0.4925,0.8273
+Random Forest,0.8614,0.8762,0.1737,0.2835,0.8043
+XGBoost,0.8673,0.61,0.5,0.5465,0.7998
+Decision Tree,0.6964,0.2608,0.4684,0.3315,0.6264
